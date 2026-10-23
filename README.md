@@ -27,14 +27,7 @@
 ## 🛠️ Things I Break (and Occasionally Fix)
 [![Skills](https://skillicons.dev/icons?i=python,cpp,go,js,pytorch,fastapi,react,nodejs,postgres,redis,docker,linux,git&perline=9&theme=dark)](https://skillicons.dev)
 
-**Also on speaking terms with:** LangChain • LangGraph • MLflow • Airflow • ChromaDB
-
-## 🚀 Stuff I'm Proud Of
-| Project | The pitch |
-|---|---|
-| **LifeFlowAI** | Multi-agent AI that plans, simulates, and argues with itself so you don't have to |
-| **Vision Transformer from Scratch** | 92% on brain MRIs |
-| **ML Tutor** | RAG over 800+ pages |
+**Also on speaking terms with:** LangChain • LangGraph • MLflow • Airflow • ChromaDB • Coffee (yes one with caffeine) 
 
 ## 🏆 Trophy Shelf
 - 🥇 Hack of the Day, Hacktoberfest Hack Day Hamirpur x GDG Ludhiana
