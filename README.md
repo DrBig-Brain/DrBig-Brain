@@ -1,105 +1,52 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Fast-64/fast64/main/images/mario_running.gif" width="120" alt="Mario running"/>
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a2e,50:16213e,100:0f3460&height=160&section=header&text=Abhinav%20Mishra&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Building%20AI%20systems%20that%20actually%20ship&descAlignY=70&descSize=16"/>
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E94560&center=true&vCenter=true&width=700&lines=ML+Engineer+%7C+Full-Stack+Developer;ECE+%40+NIT+Hamirpur;PyTorch+%7C+MLOps+%7C+Systems;Train.+Fail.+Debug.+Retrain." />
 
-  <br/>
+<img src="https://raw.githubusercontent.com/Fast-64/fast64/main/images/mario_running.gif" width="80" />
 
-  <a href="https://github.com/DrBig-Brain">
-    <img src="https://img.shields.io/badge/GitHub-0f3460?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/abhinavmishra05">
-    <img src="https://img.shields.io/badge/LinkedIn-0f3460?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:abhinav714b@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0f3460?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/DrBig-Brain/">
-    <img src="https://img.shields.io/badge/LeetCode-0f3460?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=DrBig-Brain&style=for-the-badge&color=0f3460&label=VISITORS"/>
-</div>
+# Hey, I'm Abhinav 👋.
 
----
+**ECE student by degree, Software Developer by obsession, Nerd by Tuesday.**
 
-### `$ whoami`
+*"I will own a ginger cat and name him fat tonny."*
 
-```bash
-name     : Abhinav Mishra
-role     : ML Engineer • Full-Stack Developer
-edu      : B.Tech ECE @ NIT Hamirpur
-location : Himachal Pradesh, India
-focus    : Machine Learning / MLOps / Computer Vision / Backend Systems
-status   : Building things that work in production
-```
-
----
-
-### `$ cat currently_building.log`
-
-```bash
-> Training deep learning models (from-scratch + fine-tuning)
-> Shipping end-to-end ML pipelines + RAG systems
-> Playing with multi-agent setups and MLOps tooling
-> Solving DSA + system design problems
-> Fighting Docker permissions at 2 AM (as usual)
-```
-
----
-
-### `$ ls tech_stack/`
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,js,go,java,pytorch,tensorflow,fastapi,flask,react,nodejs,postgres,mongodb,redis,docker,kubernetes,aws,linux,git&perline=9&theme=dark" />
-  </a>
-</div>
-
-<br/>
-
-**Also comfortable with:** LangChain • LangGraph • Hugging Face • MLflow • Airflow • ChromaDB • Terraform • Nginx
-
----
-
-### `$ top_projects.sh`
-
-<div align="center">
-
-| Project | What it is |
-|---------|------------|
-| **LifeFlowAI** | Multi-agent decision system (Planner → Simulator → Debate → Judge) with FastAPI + React + LangGraph |
-| **NYC Taxi Fare Pipeline** | Full MLOps pipeline: XGBoost + Airflow + MLflow + Docker + AWS (EC2/S3/RDS) |
-| **Vision Transformer from Scratch** | Patch embedding → multi-head attention → encoder blocks. 92% on brain MRI |
-| **ML Tutor** | Production RAG over 800+ pages with citations, multi-turn memory, and hallucination control |
-| **BuyNBuy** | Microservices backend (User / Catalog / Cart / Order / Payment) + API Gateway + Redis |
+[![GitHub](https://img.shields.io/badge/GitHub-0f3460?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DrBig-Brain)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f3460?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhinavmishra05)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0f3460?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/DrBig-Brain/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f3460?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-nine-omega-11.vercel.app/)
 
 </div>
 
 ---
 
-### `$ grep leadership profile.txt`
+## 🧠 The Short Version
+- 🎓 3rd-year ECE @ NIT Hamirpur
+- 🔭 Currently obsessed with: 👉👈 "why do you ask ?"
+- 🌱 Currently learning: Everything under the sun.
+- 🐱 Powered by: cats, an air fryer (aspirational), and video-games.
+- 🐛 Fun fact: 
 
-```bash
-Operations Head  →  SPEC, NIT Hamirpur
-  • Ran a national hackathon with 600+ participants
-  • Mentored 25+ students on full-stack + ML projects
+## 🛠️ Things I Break (and Occasionally Fix)
+[![Skills](https://skillicons.dev/icons?i=python,cpp,go,js,pytorch,fastapi,react,nodejs,postgres,redis,docker,linux,git&perline=9&theme=dark)](https://skillicons.dev)
 
-Volunteer       →  Team Vibhav
-  • Workshops on ML, web, and embedded systems
-```
+**Also on speaking terms with:** LangChain • LangGraph • MLflow • Airflow • ChromaDB
 
----
+## 🚀 Stuff I'm Proud Of
+| Project | The pitch |
+|---|---|
+| **LifeFlowAI** | Multi-agent AI that plans, simulates, and argues with itself so you don't have to |
+| **Vision Transformer from Scratch** | 92% on brain MRIs |
+| **ML Tutor** | RAG over 800+ pages |
 
-### `$ echo "quote"`
+## 🏆 Trophy Shelf
+- 🥇 Hack of the Day, Hacktoberfest Hack Day Hamirpur x GDG Ludhiana
+- 🎓 Amazon ML Summer School 2026
+- 🧩 250+ LeetCode problems solved (dataframes and sql included)
+- 🎪 Ran a hackathon with 600+ moderately happy humans at SPEC.
 
-```bash
-"Train. Fail. Debug. Retrain."
-```
+## 📫 Talk To Me About
+AI/ML, backend systems, hackathons, what're my neighbors up to ?, or why Docker permissions hate me at 2 AM.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Fast-64/fast64/main/images/mario_running.gif" width="80" alt="Mario"/>
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f3460,100:1a1a2e&height=80&section=footer"/>
+
+*Thanks for stopping by! Tell your pet i said hi* 🐱
+
 </div>
