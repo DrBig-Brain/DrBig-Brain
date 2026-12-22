@@ -22,7 +22,7 @@
 - 🔭 Currently obsessed with: 👉👈 "why do you ask ?"
 - 🌱 Currently learning: Everything under the sun.
 - 🐱 Powered by: cats, an air fryer (aspirational), and video-games.
-- 🐛 Fun fact: 
+- 🐛 Fun fact: Adult cats only meow at humans 🐈
 
 ## 🛠️ Things I Break (and Occasionally Fix)
 [![Skills](https://skillicons.dev/icons?i=python,cpp,go,js,pytorch,fastapi,react,nodejs,postgres,redis,docker,linux,git&perline=9&theme=dark)](https://skillicons.dev)
